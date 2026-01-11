@@ -1,0 +1,18 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Soy @avogadropunk en X.com.
+
+Este texto sirve como prueba para vincular mi cuenta de X
+con mi clave OpenPGP.
+
+Huella digital (fingerprint) de la clave OpenPGP:
+4EF8EBE6C3F1E86B1B67B91D97D57E1E53FBE40F
+Prueba generada el 2026-0-11.
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRO+Ovmw/HoaxtnuR2X1X4eU/vkDwUCaWPwVQAKCRCX1X4eU/vk
+D1z2AQDRO0sYM12gd722WeAsLqHfUhmEc9/yEbHVM4GnvtmihgD8DiUaTXvFJId5
+3Zy7msPDX42rkqItN6mSyLtvfhWwdgM=
+=2XNh
+-----END PGP SIGNATURE-----
